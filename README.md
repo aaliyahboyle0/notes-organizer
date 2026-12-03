@@ -10,3 +10,5 @@ A simple application for managing personal notes.
 
 ## Purpose
 To help users keep their important notes organized.
+## Usage
+Create personal notes and organize important information for easy reference.
