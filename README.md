@@ -12,3 +12,5 @@ A simple application for managing personal notes.
 To help users keep their important notes organized.
 ## Usage
 Create personal notes and organize important information for easy reference.
+## Project Goals
+Improve meeting preparation and discussion organization.
